@@ -1,2 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+
+# Local config, backups and exports
+config.json
+backups/
+exports/
+
+# Test samples (may contain personal saves)
 test-saves/
-testing/
+
+# Local virtualenvs
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
